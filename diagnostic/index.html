@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>30-Minute Technical Diagnostic | NeuroCrafts</title>
-  <meta name="description" content="Book a free 30-minute technical diagnostic with NeuroCrafts to review your data architecture, AI MVP scope, or Trust Map.">
+  <title>1-Page Workflow Teardown | NeuroCrafts</title>
+  <meta name="description" content="Send one operational workflow in 60 seconds and receive a tailored 1-page teardown in 3 business days — no call, no NDA, no confidential data required.">
   <meta name="theme-color" content="#0b0e13">
   <link rel="canonical" href="https://neurocrafts.online/diagnostic/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="NeuroCrafts">
-  <meta property="og:title" content="30-Minute Technical Diagnostic | NeuroCrafts">
-  <meta property="og:description" content="Book a free 30-minute technical diagnostic with NeuroCrafts to evaluate your data stack, MVP, or AI agent adoption.">
+  <meta property="og:title" content="1-Page Workflow Teardown | NeuroCrafts">
+  <meta property="og:description" content="Send one workflow in 60 seconds. Get a tailored 1-page teardown in 3 business days showing what it takes to trust an agent with it.">
   <meta property="og:url" content="https://neurocrafts.online/diagnostic/">
   <meta property="og:image" content="https://neurocrafts.online/img/og-neurocrafts.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
+  <script src="../intake.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,42 +33,152 @@
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="../#offerings">Offerings</a>
-        <a href="../#ontologies">Ontologies &amp; R&amp;D</a>
+        <a href="../#ontologies">Technology</a>
         <a href="../#method">Method</a>
-        <a href="../#contact">Contact</a>
-        <a class="nav-cta" href="./" aria-current="page">30-min Diagnostic →</a>
+        <a href="../community/">Community</a>
+        <a class="nav-cta" href="./" aria-current="page">1-Page Teardown →</a>
       </nav>
     </div>
   </header>
 
   <main id="main" class="container subpage">
-    <section class="session-grid" aria-labelledby="diagnostic-heading">
-      <div>
-        <div class="eyebrow">No-Cost Session</div>
-        <h1 id="diagnostic-heading" style="margin-bottom: 18px;">30-minute technical diagnostic</h1>
-        <p class="lead" style="margin-bottom: 28px;">
-          We review your current data foundation, the MVP you want to build, or your Trust Map together — leaving you with a concrete first step and clear verification criteria.
-        </p>
-        <div class="actions">
-          <a class="btn btn-primary" href="mailto:hello@neurocrafts.online?subject=30-Minute%20Diagnostic%20%E2%80%94%20NeuroCrafts">Email hello@neurocrafts.online</a>
-          <a class="btn btn-ghost" href="../trust-map/">Open Trust Map worksheet</a>
+    <div class="subpage-head">
+      <div class="eyebrow">Free · No call required · 3 business days</div>
+      <h1>Send us one workflow. Get a one-page teardown.</h1>
+      <p class="lead" style="margin-bottom: 14px;">
+        Describe one workflow you want data or AI to handle — quoting, reporting, onboarding, or document checks. Within three business days, you receive a tailored one-page teardown showing what it takes to trust an agent with it.
+      </p>
+      <p class="subtle-note">
+        Built for operations, product, and data leaders where a wrong answer costs money. · Want to see the output first? <a href="#sample">Read the sample teardown ↓</a> · Nonprofit or pre-revenue? <a href="../community/">Use the Community track →</a>
+      </p>
+    </div>
+
+    <section class="intake-grid" aria-label="60-second workflow brief and deliverables">
+      <form class="intake-card" data-intake-form="workflow">
+        <h2>60-second workflow brief</h2>
+        <p class="intake-sub">Four short answers. No confidential data, no NDA, no scheduling ping-pong.</p>
+
+        <div class="field">
+          <span class="field-label">1. Focus area</span>
+          <input type="hidden" name="topic" value="Data Quality & Metrics">
+          <div class="chip-group" role="group" aria-label="Focus area">
+            <button type="button" class="chip" data-topic="Data Quality & Metrics" aria-pressed="true">Data Quality &amp; Metrics</button>
+            <button type="button" class="chip" data-topic="AI Agent / Automation" aria-pressed="false">AI Agent / Automation</button>
+            <button type="button" class="chip" data-topic="Data Product / MVP" aria-pressed="false">Data Product / MVP</button>
+            <button type="button" class="chip" data-topic="Other" aria-pressed="false">Other</button>
+          </div>
         </div>
-      </div>
+
+        <div class="field">
+          <label for="wf-desc">2. The workflow (one sentence)</label>
+          <textarea id="wf-desc" name="workflow" required placeholder="We currently prepare customer quotes manually across spreadsheets and want an agent to draft them reliably."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="wf-systems">3. Systems it touches</label>
+          <input id="wf-systems" name="systems" type="text" placeholder="e.g. ERP, HubSpot, Google Sheets, PDF invoices">
+        </div>
+
+        <div class="field">
+          <label for="wf-signoff">4. Who signs off today &amp; what a mistake costs</label>
+          <input id="wf-signoff" name="signoff" type="text" placeholder="e.g. Sales lead approves · wrong price or missed rebate costs margin">
+        </div>
+
+        <div class="field">
+          <label for="wf-email">Work email (where to send your page)</label>
+          <input id="wf-email" name="email" type="email" required placeholder="you@company.com">
+        </div>
+
+        <label class="check-row">
+          <input type="checkbox" name="walkthrough">
+          <span>Also offer an optional 20-minute live walkthrough once the page is ready.</span>
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Send 60-second brief →</button>
+          <button type="button" class="btn btn-ghost" data-copy-brief>Copy brief</button>
+          <a class="inline-link" data-calcom-slot hidden target="_blank" rel="noopener noreferrer">Prefer a live slot? Book 30 min →</a>
+        </div>
+
+        <div class="intake-status" data-intake-status hidden role="status" aria-live="polite"></div>
+      </form>
 
       <dl class="session-list">
         <div class="session-item">
-          <dt>How to request</dt>
-          <dd>Write to <a href="mailto:hello@neurocrafts.online">hello@neurocrafts.online</a> or reach out on <a href="https://www.linkedin.com/in/ricalanis" target="_blank" rel="noopener noreferrer">LinkedIn</a> with 3 lines on the data, product, or AI challenge you want to tackle (no confidential data needed). We will reply with available times.</dd>
+          <dt>What you receive (in 3 business days)</dt>
+          <dd>
+            One tailored page — version zero of your workflow ontology:
+            <ul>
+              <li><strong>Where definitions break:</strong> terms your teams and systems define differently, which is where agents fail first.</li>
+              <li><strong>Autonomy boundaries:</strong> which steps AI can safely <em>Inform</em>, <em>Augment</em>, or <em>Automate</em> today.</li>
+              <li><strong>One verification test:</strong> a concrete check that must pass before automating further.</li>
+              <li><strong>First scoped move:</strong> the smallest build worth doing and what stays human.</li>
+            </ul>
+          </dd>
         </div>
+
         <div class="session-item">
-          <dt>Who it is for</dt>
-          <dd>Startups, mid-size teams building order around data and AI, as well as NGOs and early-stage businesses under our pro bono track.</dd>
+          <dt>What happens next</dt>
+          <dd>
+            Nothing, unless you want it. The page is yours to run internally. If it is useful, the natural next step is a fixed-scope <strong>Ontology &amp; Data Sprint</strong> (1–2 weeks), and this teardown becomes its starting point.
+          </dd>
         </div>
+
         <div class="session-item">
-          <dt>What you walk away with</dt>
-          <dd>An honest read on your starting point, the highest-leverage first use case or technical <em>spike</em>, verification criteria, and realistic next steps.</dd>
+          <dt>Capacity &amp; honesty guarantee</dt>
+          <dd>
+            We take a limited number of teardowns each month so every page is written manually with real engineering rigor. If your workflow isn't a fit, we tell you honestly within one business day.
+          </dd>
+        </div>
+
+        <div class="session-item">
+          <dt>Prefer to explore solo first?</dt>
+          <dd>
+            Run our 3-minute <a href="../trust-map/">printable Trust Map worksheet</a> with your team, or inspect <a href="https://github.com/ricalanis/ontofill" target="_blank" rel="noopener noreferrer">Ontofill on GitHub</a>.
+          </dd>
         </div>
       </dl>
+    </section>
+
+    <!-- PUBLISHED SAMPLE SPECIMEN -->
+    <section class="specimen" id="sample" aria-labelledby="sample-title">
+      <div class="specimen-bar">
+        <div>
+          <span class="badge badge-ontology" style="margin-right: 10px;">Sample Specimen</span>
+          <strong id="sample-title">Workflow Teardown — B2B Customer Quoting</strong>
+        </div>
+        <span class="contact-meta">Actual 1-page format · Anonymized example</span>
+      </div>
+
+      <div class="specimen-body">
+        <div class="specimen-block">
+          <h3>01 · Conflicting Definitions Found</h3>
+          <p>
+            Pricing rules live across three spreadsheets and an ERP export. <strong>“Net margin”</strong> excludes volume rebates in sales sheets but includes them in finance reports. Connecting an AI assistant today would generate fast, inconsistent prices.
+          </p>
+        </div>
+
+        <div class="specimen-block">
+          <h3>02 · Safe Autonomy Today (Trust Map)</h3>
+          <p>
+            <strong>Inform:</strong> quote turnaround time and lost-quote reasons. <strong>Augment:</strong> agent drafts standard quotes from one approved price table for human sign-off. <strong>Stays human:</strong> discount exceptions above 8% and final approval.
+          </p>
+        </div>
+
+        <div class="specimen-block">
+          <h3>03 · Verification Test Before Scaling</h3>
+          <p>
+            Replay <strong>20 historical quotes</strong> against the unified pricing model. Assert 100% agreement on list price, tax, and rebate rules, and verify that any out-of-policy discount halts automatically for approval.
+          </p>
+        </div>
+
+        <div class="specimen-block">
+          <h3>04 · Recommended First Build</h3>
+          <p>
+            <strong>2-week Ontology &amp; Data Sprint:</strong> establish one versioned pricing Golden Record in your repository, ship the 20-quote verification suite, and run a live quoting spike before scoping a full MVP.
+          </p>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -81,8 +192,9 @@
         <span class="footer-copy">© 2026 NeuroCrafts · neurocrafts.online</span>
       </div>
       <nav class="footer-nav" aria-label="Footer">
+        <a href="./" aria-current="page">1-Page Teardown</a>
         <a href="../trust-map/">Trust Map</a>
-        <a href="./" aria-current="page">Diagnostic</a>
+        <a href="../community/">Community</a>
         <a href="../privacy/">Privacy</a>
         <a href="../terms/">Terms</a>
       </nav>

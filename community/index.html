@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community &amp; Pro Bono Track | NeuroCrafts</title>
+  <meta name="description" content="NeuroCrafts reserves monthly pro bono working sessions and workflow teardowns for nonprofits and early-stage businesses.">
+  <meta name="theme-color" content="#0b0e13">
+  <link rel="canonical" href="https://neurocrafts.online/community/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="NeuroCrafts">
+  <meta property="og:title" content="Community &amp; Pro Bono Track | NeuroCrafts">
+  <meta property="og:description" content="Monthly no-cost data and AI working sessions for nonprofits and people launching a new business.">
+  <meta property="og:url" content="https://neurocrafts.online/community/">
+  <meta property="og:image" content="https://neurocrafts.online/img/og-neurocrafts.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../intake.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="../" aria-label="NeuroCrafts, home">
+        <img src="../img/isotipo.svg" alt="" width="32" height="32">
+        <span>NeuroCrafts</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../#offerings">Offerings</a>
+        <a href="../#ontologies">Technology</a>
+        <a href="../#method">Method</a>
+        <a href="./" aria-current="page">Community</a>
+        <a class="nav-cta" href="../diagnostic/">1-Page Teardown →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container subpage">
+    <div class="subpage-head">
+      <div class="eyebrow">Community · Pro Bono Allocation</div>
+      <h1>Data &amp; AI support for nonprofits and new businesses.</h1>
+      <p class="lead">
+        We reserve a separate monthly allocation of free working sessions for nonprofits, civic organizations, and early-stage founders — bringing the same engineering discipline to identify one practical improvement your team can maintain independently.
+      </p>
+    </div>
+
+    <section class="intake-grid" aria-label="Community support request">
+      <form class="intake-card" data-intake-form="community">
+        <h2>Request a community slot</h2>
+        <p class="intake-sub">Short context only — no sensitive beneficiary or personal data.</p>
+
+        <div class="field">
+          <span class="field-label">1. Organization type</span>
+          <input type="hidden" name="topic" value="Nonprofit / NGO">
+          <div class="chip-group" role="group" aria-label="Organization type">
+            <button type="button" class="chip" data-topic="Nonprofit / NGO" aria-pressed="true">Nonprofit / NGO</button>
+            <button type="button" class="chip" data-topic="Civic / Public Interest" aria-pressed="false">Civic / Public Interest</button>
+            <button type="button" class="chip" data-topic="New Business / Pre-Revenue" aria-pressed="false">New Business / Pre-Revenue</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="org-name">2. Organization or project name</label>
+          <input id="org-name" name="org" type="text" required placeholder="e.g. Local education nonprofit">
+        </div>
+
+        <div class="field">
+          <label for="org-wf">3. What bottleneck would help your mission most?</label>
+          <textarea id="org-wf" name="workflow" required placeholder="e.g. Consolidating volunteer/program records or designing a lightweight AI tool our small team can run at $0."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="org-email">Your email</label>
+          <input id="org-email" name="email" type="email" required placeholder="you@organization.org">
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Send community request →</button>
+          <button type="button" class="btn btn-ghost" data-copy-brief>Copy request</button>
+        </div>
+
+        <div class="intake-status" data-intake-status hidden role="status" aria-live="polite"></div>
+      </form>
+
+      <dl class="session-list">
+        <div class="session-item">
+          <dt>How the track works</dt>
+          <dd>We open <strong>2 pro bono slots per month</strong>. You receive the same structured 1-page teardown and, when helpful, a working prototype or template your team can operate at near-zero cost.</dd>
+        </div>
+        <div class="session-item">
+          <dt>What we prioritize</dt>
+          <dd>Teams with a concrete data bottleneck or manual operational workflow where a small, sustainable technical improvement frees real hours for the mission.</dd>
+        </div>
+        <div class="session-item">
+          <dt>Commercial company?</dt>
+          <dd>If you represent a funded startup or established business, please use our <a href="../diagnostic/">1-Page Workflow Teardown</a> track instead so community slots stay open for nonprofits and new ventures.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+        <a class="wordmark" href="../" aria-label="NeuroCrafts, home">
+          <img src="../img/isotipo.svg" alt="" width="28" height="28">
+          <span>NeuroCrafts</span>
+        </a>
+        <span class="footer-copy">© 2026 NeuroCrafts · neurocrafts.online</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="../diagnostic/">1-Page Teardown</a>
+        <a href="../trust-map/">Trust Map</a>
+        <a href="./" aria-current="page">Community</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
