@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Trust Map | Ricardo Alanís, NeuroCrafts</title>
+<meta name="description" content="A one-page worksheet to align your team on which operational tasks AI should inform, augment, or automate. Ready to print and review.">
+<meta name="theme-color" content="#0b0e13">
+<link rel="canonical" href="https://neurocrafts.online/trust-map/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="NeuroCrafts">
+<meta property="og:title" content="The Trust Map | Ricardo Alanís, NeuroCrafts">
+<meta property="og:description" content="A one-page worksheet to decide with your team which tasks AI should inform, augment, or automate.">
+<meta property="og:url" content="https://neurocrafts.online/trust-map/">
+<meta property="og:image" content="https://neurocrafts.online/img/og-neurocrafts.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NeuroCrafts: governed data, ontologies, and production AI products on a dark architectural canvas.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @page { size: letter; margin: 12mm; }
+  :root{
+    --ink:#111111; --ink-soft:#4a4a4a; --ink-mute:#676767;
+    --paper:#ffffff; --rule:#111111; --hair:#c9c9c9;
+    --accent:#0b8f66; --fill:#f2f4f5;
+    --display: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#f3f6fa; --ink-soft:#b8c3d1; --ink-mute:#8c98a8;
+      --paper:#0b0e13; --rule:#f3f6fa; --hair:#2a3545;
+      --accent:#10d69a; --fill:#131924;
+    }
+  }
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 9.2pt; line-height: 1.42; -webkit-font-smoothing: antialiased;
+  }
+  .sheet{ width:100%; max-width:190mm; margin:0 auto; padding:10mm 6mm 8mm; }
+  header{ border-bottom:2.5px solid var(--rule); padding-bottom:3.2mm; margin-bottom:3.6mm; }
+  .eyebrow{ font-size:6.6pt; letter-spacing:.22em; text-transform:uppercase; font-weight:700; color:var(--ink-mute); margin:0 0 1.6mm; }
+  h1{ margin:0; font-family:var(--display); font-size:29pt; line-height:1.0; font-weight:700; letter-spacing:-0.015em; }
+  .deck{ margin:1.6mm 0 0; font-size:10pt; font-weight:500; color:var(--ink-soft); max-width:140mm; }
+  .ladder{ margin:0 0 3.8mm; padding-left:3.4mm; border-left:2.5px solid var(--accent); font-size:9.6pt; line-height:1.5; }
+  .ladder strong{ font-weight:800; }
+  .instruction{ display:flex; align-items:baseline; gap:2.5mm; margin-bottom:2.2mm; flex-wrap:wrap; }
+  .step-no{ font-size:6.6pt; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-mute); white-space:nowrap; }
+  .instruction p{ margin:0; font-size:8.4pt; color:var(--ink-soft); flex:1 1 60%; }
+  .instruction em{ font-style:normal; font-weight:700; color:var(--ink); }
+  table{ width:100%; border-collapse:collapse; table-layout:fixed; margin-bottom:4.4mm; }
+  thead th{ padding:0 0 1.4mm; text-align:left; vertical-align:bottom; font-size:7.4pt; font-weight:800; letter-spacing:.16em; text-transform:uppercase; border-bottom:2px solid var(--rule); }
+  thead th.corner{ width:28mm; }
+  thead th .num{ display:block; font-size:6.4pt; font-weight:700; letter-spacing:.1em; color:var(--ink-mute); margin-bottom:.4mm; }
+  tbody th{ text-align:left; vertical-align:top; padding:3.4mm 4mm 3.4mm 0; font-size:9.6pt; font-weight:800; letter-spacing:.05em; border-bottom:1px solid var(--hair); border-right:1.5px solid var(--rule); }
+  tbody tr:last-child th, tbody tr:last-child td{ border-bottom:1.5px solid var(--rule); }
+  tbody td{ vertical-align:top; padding:3.4mm 3mm; border-bottom:1px solid var(--hair); border-right:1px solid var(--hair); }
+  tbody td:last-child{ border-right:0; padding-right:0; }
+  .cell{ display:flex; align-items:flex-start; gap:1.8mm; }
+  .box{ flex:0 0 auto; width:3.6mm; height:3.6mm; margin-top:.5mm; border:1.4px solid var(--ink); border-radius:.5mm; }
+  .claim{ margin:0; font-size:8.5pt; line-height:1.4; }
+  .proof{ border:2.5px solid var(--rule); padding:3.4mm 4mm; margin-bottom:4.2mm; background:var(--fill); }
+  .proof .step-no{ display:block; margin-bottom:1.4mm; }
+  .proof p{ margin:0 0 1.4mm; font-size:8.6pt; }
+  .proof p:last-child{ margin-bottom:0; }
+  .question{ font-family:var(--display); font-size:12.5pt !important; font-weight:700; line-height:1.26; margin:0 0 1.8mm !important; }
+  .floor{ font-weight:800; }
+  .move{ margin-bottom:4mm; }
+  .move > .step-no{ display:block; margin-bottom:1.6mm; }
+  .rule-line{ margin:0 0 2.4mm; padding:1.8mm 0; border-top:1.5px solid var(--rule); border-bottom:1.5px solid var(--rule); font-size:9pt; }
+  .advice{ display:grid; grid-template-columns:repeat(3, 1fr); gap:4mm; }
+  .advice div{ border-top:1px solid var(--hair); padding-top:1.6mm; }
+  .advice h3{ margin:0 0 1mm; font-size:7.4pt; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+  .advice h3 span{ color:var(--accent); }
+  .advice p{ margin:0; font-size:8pt; line-height:1.4; color:var(--ink-soft); }
+  footer{ border-top:2.5px solid var(--rule); padding-top:2.4mm; display:flex; justify-content:space-between; align-items:baseline; gap:4mm; flex-wrap:wrap; }
+  .byline{ font-size:8pt; font-weight:800; letter-spacing:.04em; white-space:nowrap; }
+  .offer{ font-size:7.2pt; color:var(--ink-mute); text-align:right; margin:0; flex:1 1 auto; }
+  .offer strong{ color:var(--ink); font-weight:700; }
+  a{ color:inherit; text-underline-offset:.18em; }
+  .sheet-nav{ display:flex; flex-wrap:wrap; gap:.25rem 1rem; justify-content:space-between; margin-bottom:1.5rem; font-size:.9375rem; }
+  .sheet-nav a{ display:inline-flex; min-height:44px; align-items:center; }
+  .sheet-nav a:first-child{ font-weight:700; text-decoration:none; }
+  @media screen and (max-width:760px){
+    body{ font-size:15px; line-height:1.5; }
+    .sheet{ padding:22px 18px 30px; }
+    h1{ font-size:34px; }
+    table, thead, tbody, tr, th, td{ display:block; width:100%; }
+    thead{ display:none; }
+    tbody tr{ border:1.5px solid var(--ink); margin-bottom:16px; }
+    tbody th{ border:0; border-bottom:1.5px solid var(--ink); padding:8px 12px; font-size:14px; }
+    tbody td{ border:0; border-bottom:1px solid var(--hair); padding:10px 12px; }
+    tbody tr td:last-child{ border-bottom:0; }
+    td::before{ content:attr(data-col); display:block; font-size:10px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-mute); margin-bottom:5px; }
+    .box{ width:16px; height:16px; margin-top:2px; }
+    .claim{ font-size:14px; }
+    .advice{ grid-template-columns:1fr; gap:14px; }
+    footer{ flex-direction:column; align-items:flex-start; gap:8px; }
+    .offer{ text-align:left; font-size:12px; }
+  }
+  @media print{
+    :root{ --ink:#000; --ink-soft:#000; --ink-mute:#444; --paper:#fff; --rule:#000; --hair:#999; --accent:#000; --fill:#fff; }
+    html, body{ background:#fff !important; color:#000 !important; font-size:9pt; }
+    .sheet{ max-width:none; padding:0; width:100%; }
+    .sheet-nav{ display:none; }
+    a{ text-decoration:none; }
+    header, .proof, .rule-line, table, .advice, footer, tbody tr{ break-inside:avoid; page-break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <nav class="sheet-nav" aria-label="Worksheet navigation">
+    <a href="../">NeuroCrafts</a>
+    <a href="../#trust-map">Try interactive simulator</a>
+    <a href="../diagnostic/">Book a 30-min diagnostic</a>
+  </nav>
+
+  <header>
+    <p class="eyebrow">Self-Diagnostic · Commercial &amp; Operational Workflows</p>
+    <h1>The Trust Map</h1>
+    <p class="deck">Where your operation stands today — and the single safest step up.</p>
+  </header>
+
+  <p class="ladder">
+    Intelligence is earned in steps: first <strong>inform</strong>, then <strong>augment</strong>,
+    and only once verified trust exists, <strong>automate</strong>. This is not purely a technology problem —
+    it is an operational discipline. No team can skip rungs without silent failure.
+  </p>
+
+  <div class="instruction">
+    <span class="step-no">01 · The Matrix</span>
+    <p>Check the <em>rightmost</em> cell that is true today. Be honest: mark what actually holds in production, not what you plan to build.</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th class="corner" scope="col" aria-label="Workflow"></th>
+        <th scope="col"><span class="num">Level 1</span>Inform</th>
+        <th scope="col"><span class="num">Level 2</span>Augment</th>
+        <th scope="col"><span class="num">Level 3</span>Automate</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Quoting</th>
+        <td data-col="Inform"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“I know with hard numbers — not gut feel — how long quotes take and how many we lost last month.”</p></div></td>
+        <td data-col="Augment"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“An agent or workflow drafts the quote from governed rules; I review and approve before sending.”</p></div></td>
+        <td data-col="Automate"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“Standard quotes go out automatically under policy rules. I only handle exceptions.”</p></div></td>
+      </tr>
+      <tr>
+        <th scope="row">Proposing</th>
+        <td data-col="Inform"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“I know our exact proposal close rate and the real reasons lost proposals didn't convert.”</p></div></td>
+        <td data-col="Augment"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“Proposals are built from structured historical data, not from a rep's memory.”</p></div></td>
+        <td data-col="Automate"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“Follow-ups run reliably on agreed milestones without anyone having to remember.”</p></div></td>
+      </tr>
+      <tr>
+        <th scope="row">Documenting</th>
+        <td data-col="Inform"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“I can see in seconds which fields or files are missing on any active record.”</p></div></td>
+        <td data-col="Augment"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“Document fields are extracted and validated automatically; my team simply confirms.”</p></div></td>
+        <td data-col="Automate"><div class="cell"><span class="box" aria-hidden="true"></span><p class="claim">“An invalid document is caught BEFORE it halts operations, not after.”</p></div></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <section class="proof">
+    <span class="step-no">02 · The Trust Test</span>
+    <p>For every box you checked, ask one question:</p>
+    <p class="question">“Would you bet your best customer's operation on this, with no human reviewing it first?”</p>
+    <p>If the answer is no, cross it out. You are one column to the left of where you thought. That isn't bad news — it is your real baseline. <span class="floor">Reliable data is the floor, not the ceiling.</span></p>
+  </section>
+
+  <section class="move">
+    <span class="step-no">03 · Your Next Move</span>
+    <p class="rule-line"><strong>The rule:</strong> never jump columns. Move up <strong>one</strong> rung, on <strong>one</strong> workflow: the one burning the most hours every week.</p>
+    <div class="advice">
+      <div>
+        <h3>If you are at <span>Inform</span></h3>
+        <p>Measure one week before buying software. Capture turnaround times, bottlenecks, and losses. What you don't record doesn't exist — and if you only track wins, you'll think you're batting 1.000.</p>
+      </div>
+      <div>
+        <h3>If you are at <span>Augment</span></h3>
+        <p>Skip the false choice between messy spreadsheets and a giant ERP. Build a governed intermediate data layer that is structured enough to verify and simple enough for your team to own.</p>
+      </div>
+      <div>
+        <h3>If you are at <span>Automate</span></h3>
+        <p>Decide explicitly what will NOT be automated. Irreversible decisions stay in human hands — a model is measured by the cost of its worst failure, not its average demo.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="byline">Ricardo Alanís, NeuroCrafts</span>
+    <p class="offer">Free 30-minute review at <a href="../diagnostic/"><strong>neurocrafts.online/diagnostic/</strong></a></p>
+  </footer>
+</main>
+</body>
+</html>
